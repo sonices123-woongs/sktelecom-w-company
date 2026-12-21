@@ -12,7 +12,7 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 .tworld-link{color:#2c3540;border:1px solid #d8dfe6;min-height:42px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;white-space:nowrap;font-weight:800;font-size:17px;transition:color .2s,border-color .2s}
 .tworld-link span{font-size:13px;font-weight:650}
 .tworld-link:hover{color:var(--brand);border-color:var(--brand)}
-.corporate-hero{position:relative;isolation:isolate;background:#132334 url('assets/daegu-office-sign-real.webp') center 42%/cover no-repeat;color:#fff;min-height:525px;display:flex;align-items:center}
+.corporate-hero{position:relative;isolation:isolate;background:#132334;color:#fff;min-height:525px;display:flex;align-items:center}
 .hero-shade{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(11,23,37,.88) 0%,rgba(15,28,43,.74) 36%,rgba(15,26,39,.22) 72%,rgba(12,25,39,.06) 100%)}
 .corporate-hero-inner{width:100%;padding-top:76px;padding-bottom:90px}
 .hero-intro{color:#f2f4f7;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:650;margin-bottom:25px;letter-spacing:.07em}
@@ -68,7 +68,7 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 .home-location h2{font-size:29px;margin:0 0 9px}
 .home-location p{margin:0;color:var(--muted);font-size:16px}
 .page-heading{position:relative;color:#fff;background:#1c2c40;overflow:hidden;min-height:260px;isolation:isolate}
-.page-heading:after{content:"";position:absolute;right:0;top:0;bottom:0;width:60%;z-index:-1;background:linear-gradient(90deg,#1c2c40 0%,#1c2c40b0 30%,#1c2c4077 100%),url('assets/daegu-office-sign-real.webp') center 40%/cover}
+.page-heading:after{content:"";position:absolute;right:0;top:0;bottom:0;width:60%;z-index:-1;background:linear-gradient(90deg,#1c2c40 0%,#1c2c40b0 30%,#1c2c4077 100%)}
 .page-heading .wrap{padding-top:28px;padding-bottom:48px}
 .breadcrumb{display:flex;align-items:center;gap:9px;color:#d3dce7;font-size:14px;margin-bottom:31px}
 .breadcrumb a:hover{text-decoration:underline}
@@ -142,3 +142,12 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 /* Partnership is the first contact route for prospective retailers. */
 .corporate .home-link-grid{padding-top:54px!important;padding-bottom:10px!important}
 @media(max-width:600px){.corporate .home-link-grid{padding-top:30px!important;padding-bottom:5px!important}}
+
+/* Office photograph and independent sign lettering share the same camera plane. */
+.corporate-hero,.page-heading{isolation:isolate;overflow:hidden}
+.office-visual{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:url('assets/daegu-office-sign-panel.webp') center 42%/cover no-repeat}
+.page-heading>.office-visual{left:40%;background-position:center 40%}
+.office-photo-plane{position:absolute;left:0;top:0;width:1774px;height:887px;transform-origin:0 0;visibility:hidden}
+.office-photo-plane .office-photo{position:absolute;top:0;left:0;width:1774px;height:887px;display:block;max-width:none}
+.office-photo-plane .office-sign-lettering{position:absolute;left:0;top:0;width:780px;height:320px;max-width:none;display:block;transform-origin:0 0;transform:matrix3d(-0.21983081263053,-0.18832238651248,0,-0.00024429045893879,-0.14266847454711,0.19204263443504,0,-0.00012837645623499,0,0,1,0,1341.4066643922,287.91745927625,0,1);filter:drop-shadow(1px 1px 0.6px #211e1c8c)}
+@media(max-width:600px){.corporate-hero>.office-visual{background-position:80% center}}
