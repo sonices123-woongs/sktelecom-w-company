@@ -231,3 +231,22 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 .company-greeting p strong{color:#243140;font-weight:800}
 @media(max-width:900px) and (min-width:761px){.company-greeting-lead{grid-template-columns:minmax(0,1fr) minmax(150px,33%);gap:12px}.company-greeting-heading h3{font-size:26px}}
 @media(max-width:760px){.company-greeting-lead{grid-template-columns:1fr;gap:16px;margin-bottom:20px}.company-greeting-photo{width:min(100%,310px);justify-self:end;transform:translateY(6px)}.company-greeting-heading h3{font-size:clamp(23px,5vw,30px)}}
+
+/* Slightly larger shared header type and a more open, stepped motto composition. */
+.corporate .brand b{font-size:24px}
+.corporate .brand small{font-size:14px}
+.corporate .header nav{font-size:17px;gap:30px}
+.tworld-link{font-size:18px}
+.tworld-link span{font-size:14px}
+.company-motto-question{letter-spacing:-.04em;gap:.2em;justify-content:flex-start;font-size:clamp(27px,3.6vw,50px)}
+.company-motto-dots{letter-spacing:.055em}
+.company-motto-words{margin-left:0;gap:6px}
+.company-motto-words span:first-child{padding-left:12%}
+.company-motto-words span:nth-child(2){padding-left:23%}
+.company-motto-words span:nth-child(3){padding-left:34%}
+.company-motto-best{text-align:right;letter-spacing:.015em;margin-top:28px;padding-top:20px;font-size:clamp(20px,2.4vw,34px)}
+@media(max-width:1080px){.corporate .header nav{font-size:16px;gap:18px}.corporate .brand b{font-size:22px}}
+@media(max-width:860px){.corporate .header nav{font-size:17px;gap:0}}
+@media(max-width:760px){.company-motto-question{font-size:clamp(30px,9vw,45px)}.company-motto-words{font-size:clamp(24px,6.7vw,32px)}.company-motto-best{font-size:clamp(20px,6.3vw,29px)}}
+@media(max-width:600px){.corporate .brand b{font-size:18px}.corporate .brand small{font-size:13px}.tworld-link{font-size:15px}}
+@media(max-width:360px){.corporate .brand b{font-size:16px}.corporate .brand small{font-size:12px}.tworld-link{font-size:13px}.company-motto-type{padding:25px 24px}}
