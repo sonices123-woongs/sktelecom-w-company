@@ -151,3 +151,68 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 .office-photo-plane .office-photo{position:absolute;top:0;left:0;width:1774px;height:887px;display:block;max-width:none}
 .office-photo-plane .office-sign-lettering{position:absolute;left:0;top:0;width:780px;height:320px;max-width:none;display:block;transform-origin:0 0;transform:matrix3d(-0.21983081263053,-0.18832238651248,0,-0.00024429045893879,-0.14266847454711,0.19204263443504,0,-0.00012837645623499,0,0,1,0,1341.4066643922,287.91745927625,0,1);filter:drop-shadow(1px 1px 0.6px #211e1c8c)}
 @media(max-width:600px){.corporate-hero>.office-visual{background-position:80% center}}
+
+/* Corporate profile: persistent left navigation and independent content panels. */
+.corporate .company-layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;align-items:start;padding-top:58px;padding-bottom:74px;scroll-margin-top:95px}
+.company-sidebar{position:sticky;top:108px;border:1px solid #e0e5ea;border-radius:8px;overflow:hidden;background:#fff}
+.company-sidebar-title{color:#fff;background:#1d2d40;font-size:21px;letter-spacing:-.045em;font-weight:800;padding:23px 20px}
+.company-subnav{display:grid}
+.company-subnav a{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #e6e9ed;border-left:3px solid transparent;padding:18px 17px;color:#333e4a;font-size:15px;font-weight:650;letter-spacing:-.035em;transition:background .18s,color .18s}
+.company-subnav a span{font-size:21px;line-height:1;color:#a4adb7;font-family:system-ui,sans-serif}
+.company-subnav a:hover,.company-subnav a:focus-visible{background:#f4f6f8;color:#ce4836}
+.company-subnav a.is-current{border-left-color:#e94b35;background:#fff3ef;color:#cf4936;font-weight:800}
+.company-subnav a.is-current span{color:#df5844}
+.company-content{min-width:0}
+.company-panel{scroll-margin-top:110px;min-width:0}
+.company-panel[hidden]{display:none!important}
+.company-panel:not([hidden])+.company-panel:not([hidden]){margin-top:55px}
+.company-panel-heading{padding-bottom:23px;border-bottom:1px solid #dfe5eb;margin:0 0 30px}
+.company-panel-heading h2{font-size:clamp(29px,3.3vw,42px);line-height:1.22;letter-spacing:-.055em;margin:0 0 10px;color:#1d2937;font-weight:850}
+.company-panel-heading p{font-size:16px;color:#687584;line-height:1.6;margin:0}
+.company-overview-feature{display:grid;grid-template-columns:1fr 1.04fr;gap:26px;align-items:center;margin:0 0 32px}
+.company-overview-copy h3{font-size:clamp(25px,2.7vw,35px);letter-spacing:-.06em;line-height:1.3;margin:0 0 20px;color:#1d2937;font-weight:850}
+.company-overview-copy p{font-size:16px;color:#566171;line-height:1.85;margin:0 0 12px}
+.company-overview-motto{margin-top:22px;border-left:3px solid #e94b35;padding-left:13px;font-size:16px;color:#777f89;line-height:1.65;letter-spacing:-.025em}
+.company-overview-motto strong{color:#cb4633;font-size:17px}
+.company-motto-photo{width:100%;aspect-ratio:4/3;background:#d6ccc0 url('assets/company-motto.webp') center center/cover no-repeat;border-radius:9px;box-shadow:0 6px 25px #2638470d}
+.company-detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 35px;border:1px solid #e1e6eb;border-radius:9px;overflow:hidden;background:#f6f8fa}
+.company-detail-grid>div{padding:19px 13px 20px;border-left:1px solid #dfe5eb;min-width:0}
+.company-detail-grid>div:first-child{border-left:0}
+.company-detail-grid dt{color:#64707e;font-size:13px;margin:0 0 11px;font-weight:650}
+.company-detail-grid dt small{display:block;font-size:11px;line-height:1.4;margin-top:2px;color:#7c8793}
+.company-detail-grid dd{margin:0;color:#1d2937;font-size:clamp(16px,1.6vw,23px);letter-spacing:-.05em;line-height:1.25;font-weight:850;overflow-wrap:anywhere}
+.company-detail-grid .company-count{color:#d64b37;font-size:clamp(19px,2.2vw,29px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.company-count small{font-size:12px;margin-left:2px}
+.company-info-table{margin:0;border-top:2px solid #304156}
+.company-info-table>div{display:grid;grid-template-columns:130px 1fr;border-bottom:1px solid #e1e6eb}
+.company-info-table dt,.company-info-table dd{margin:0;padding:15px 17px;font-size:15px;line-height:1.65}
+.company-info-table dt{font-weight:750;color:#465261;background:#f7f9fb}
+.company-info-table dd{color:#394451}
+.company-history-stage{position:relative;isolation:isolate;overflow:hidden;border:1px solid #e0e5ea;border-radius:9px;min-height:540px;background:#fff;padding:35px 30px 45px}
+.company-award-photo{position:absolute;inset:0 0 0 36%;z-index:-1;background:url('assets/company-awards.webp') center 70%/cover no-repeat;opacity:.34;mask-image:linear-gradient(90deg,transparent 0%,#000 38%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%)}
+.company-timeline{list-style:none;margin:0;padding:0;max-width:620px;position:relative}
+.company-timeline:before{content:"";position:absolute;top:18px;bottom:75px;left:137px;width:1px;background:#d9dfe5}
+.company-timeline li{position:relative;display:grid;grid-template-columns:115px 22px minmax(0,1fr);column-gap:12px;align-items:start;min-height:76px;padding:14px 0}
+.company-timeline time{font-weight:750;color:#546171;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:-.025em;white-space:nowrap;line-height:1.4;padding-top:5px}
+.company-timeline-dot{width:13px;height:13px;border:3px solid #fff;background:#df6150;box-shadow:0 0 0 1px #e07160;border-radius:50%;justify-self:center;margin-top:7px}
+.company-timeline h3{font-size:21px;font-weight:750;color:#243140;margin:0;line-height:1.4;letter-spacing:-.045em}
+.company-timeline h3 strong{font-weight:850;color:#1e2d3d}
+.company-timeline-current{min-height:125px!important}
+.company-timeline-current time{color:#d54a37}
+.company-timeline-current .company-timeline-dot{background:#e94b35;box-shadow:0 0 0 2px #e94b35;width:15px;height:15px}
+.company-timeline-current p{margin:0 0 5px;color:#47576a;font-weight:700;font-size:15px}
+.company-timeline-current h3{font-size:clamp(30px,4.3vw,44px);line-height:1.12;margin:0 0 6px;color:#d34732;font-variant-numeric:tabular-nums}
+.company-timeline-current h3 strong{color:#d34732;font-weight:900}
+.company-timeline-current h3 small{font-size:17px;font-weight:750}
+.company-timeline-current p.company-current-date{font-size:13px;font-weight:600;color:#697584}
+.company-award-caption{position:absolute;right:15px;bottom:10px;font-size:11px;color:#63717f}
+.company-greeting{position:relative;border-top:3px solid #e94b35;padding:32px 32px 35px;background:#f7f9fb;border-radius:0 0 8px 8px}
+.company-draft-label{display:inline-block;color:#a64e39;background:#fff0e9;border:1px solid #f0c9bc;border-radius:4px;padding:4px 8px;font-size:12px;font-weight:700;margin:0 0 16px}
+.company-greeting h3{font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.055em;line-height:1.42;color:#243140;margin:0 0 24px}
+.company-greeting p{max-width:760px;font-size:16px;color:#465363;line-height:1.95;margin:0 0 16px;word-break:keep-all;overflow-wrap:anywhere}
+.company-greeting-signature{text-align:right;border-top:1px solid #dfe5eb;margin-top:30px;padding-top:18px;color:#566171;font-size:15px}
+.company-greeting-signature strong{font-size:17px;color:#1d2937;display:block;margin-top:5px}
+.company-panel .org-chart{max-width:none}
+@media(max-width:1020px){.corporate .company-layout{grid-template-columns:175px minmax(0,1fr);gap:30px}.company-overview-feature{gap:19px}.company-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.company-detail-grid>div:nth-child(3){border-left:0}.company-detail-grid>div:nth-child(n+3){border-top:1px solid #dfe5eb}.company-panel .org-branches{gap:8px}.company-panel .org-branches article{padding:18px 7px}.company-panel .org-branches h3{font-size:17px}.company-panel .org-branches p{font-size:14px}}
+@media(max-width:760px){.corporate .company-layout{display:block;padding-top:25px;padding-bottom:45px;scroll-margin-top:76px}.company-sidebar{position:static;margin:0 0 28px;border-radius:7px}.company-sidebar-title{display:none}.company-subnav{grid-template-columns:repeat(4,minmax(0,1fr))}.company-subnav a{padding:13px 7px;font-size:13px;justify-content:center;border-left:1px solid #e6e9ed;border-top:0;border-bottom:3px solid transparent;text-align:center;white-space:nowrap}.company-subnav a:first-child{border-left:0}.company-subnav a span{display:none}.company-subnav a.is-current{border-left-color:#e6e9ed;border-bottom-color:#e94b35}.company-panel{scroll-margin-top:82px}.company-panel-heading{padding-bottom:16px;margin-bottom:22px}.company-panel-heading h2{font-size:30px}.company-panel-heading p{font-size:15px}.company-overview-feature{grid-template-columns:1fr;gap:22px;margin-bottom:25px}.company-overview-copy h3{font-size:30px}.company-overview-copy h3 br:nth-of-type(2){display:none}.company-motto-photo{max-width:520px;margin:auto}.company-detail-grid{margin-bottom:24px}.company-info-table>div{grid-template-columns:90px 1fr}.company-info-table dt,.company-info-table dd{padding:10px 12px;font-size:14px}.company-history-stage{padding:22px 12px 38px;min-height:464px}.company-timeline:before{left:97px;bottom:62px}.company-timeline li{grid-template-columns:82px 18px minmax(0,1fr);gap:6px;min-height:65px;padding:12px 0}.company-timeline time{font-size:13px}.company-timeline h3{font-size:18px}.company-timeline-current h3{font-size:34px}.company-timeline-current p{font-size:13px}.company-award-photo{left:22%;opacity:.20}.company-greeting{padding:24px 18px}.company-greeting p{font-size:15px}.company-panel .org-branches{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:15px}.company-panel .org-branches:before,.company-panel .org-branches article:before{display:none}}
+@media(max-width:370px){.company-subnav{grid-template-columns:repeat(2,minmax(0,1fr))}.company-subnav a:nth-child(n+3){border-top:1px solid #e6e9ed}.company-timeline li{grid-template-columns:76px 16px minmax(0,1fr);gap:5px}.company-timeline:before{left:89px}.company-timeline time{font-size:12px}.company-timeline h3{font-size:16px}.company-timeline-current h3{font-size:30px}}
