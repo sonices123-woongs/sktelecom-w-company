@@ -28,12 +28,13 @@ function renderStores(){
  grid.append(el);
  }
 }
+if(grid && input && count){
 filters.forEach(b=>b.addEventListener("click",()=>{active=b.dataset.filter;filters.forEach(f=>{const sel=f===b;f.classList.toggle("active",sel);f.setAttribute("aria-pressed",String(sel));});renderStores();}));
 input.addEventListener("input",renderStores);renderStores();
+}
 const menu=document.querySelector(".menu-toggle"), nav=document.querySelector("#nav");
 function closeMenu(){nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","메뉴 열기");}
 menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"메뉴 닫기":"메뉴 열기");});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu();});
-if("IntersectionObserver" in window){let observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){nav.querySelectorAll("a").forEach(a=>a.classList.toggle("active",a.hash==="#"+e.target.id));}}},{rootMargin:"-21% 0px -55% 0px"});document.querySelectorAll("main section[id]").forEach(s=>observer.observe(s));}
-document.getElementById("copy-address").addEventListener("click",async()=>{const status=document.getElementById("copy-status");try{await navigator.clipboard.writeText("대구광역시 중구 달구벌대로 2068, 5층 (남산동)");status.textContent="주소를 복사했습니다.";}catch{status.textContent="복사할 수 없습니다. 위 주소를 직접 선택해 주세요.";}});document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("copy-address")?.addEventListener("click",async()=>{const status=document.getElementById("copy-status");try{await navigator.clipboard.writeText("대구광역시 중구 달구벌대로 2068, 5층 (남산동)");status.textContent="주소를 복사했습니다.";}catch{status.textContent="복사할 수 없습니다. 위 주소를 직접 선택해 주세요.";}});document.getElementById("year").textContent=new Date().getFullYear();
