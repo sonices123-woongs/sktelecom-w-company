@@ -250,3 +250,20 @@ body.corporate{background:#fff;font-family:system-ui,-apple-system,BlinkMacSyste
 @media(max-width:760px){.company-motto-question{font-size:clamp(30px,9vw,45px)}.company-motto-words{font-size:clamp(24px,6.7vw,32px)}.company-motto-best{font-size:clamp(20px,6.3vw,29px)}}
 @media(max-width:600px){.corporate .brand b{font-size:18px}.corporate .brand small{font-size:13px}.tworld-link{font-size:15px}}
 @media(max-width:360px){.corporate .brand b{font-size:16px}.corporate .brand small{font-size:12px}.tworld-link{font-size:13px}.company-motto-type{padding:25px 24px}}
+
+/* Company scale and partner detail layout. */
+.company-motto-question{align-items:center}
+.company-motto-logo{display:block;flex:0 0 auto;width:1.85em;height:1.48em;object-fit:contain;mix-blend-mode:multiply;max-width:36%}
+.company-primary-grid{margin-bottom:12px}
+.company-scale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.company-scale-grid>div:nth-child(3){border-left:1px solid #dfe5eb;border-top:0}
+.company-scale-grid>div{display:flex;flex-direction:column;justify-content:space-between}
+.company-scale-grid dt{min-height:29px}
+.partner-layout .company-panel-heading{margin-bottom:24px}
+.partner-detail-feature{padding:32px 34px 30px;background:linear-gradient(145deg,#fff,#f6f8fa);border:1px solid #e2e7ec;border-top:3px solid #e94b35;border-radius:0 0 9px 9px}
+.partner-detail-feature h3{font-size:clamp(25px,3vw,36px);color:#1d2937;line-height:1.38;letter-spacing:-.055em;font-weight:850;margin:0 0 24px;word-break:keep-all}
+.partner-detail-feature h3 strong{color:#ce4735}
+.partner-detail-feature p{color:#465363;font-size:17px;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere;margin:0 0 16px}
+.partner-layout .service-callout{margin-top:28px}
+@media(max-width:760px){.partner-layout .company-subnav{grid-template-columns:repeat(3,minmax(0,1fr))}.partner-layout .company-subnav a{font-size:14px}.partner-detail-feature{padding:24px 20px}.partner-detail-feature p{font-size:16px}.company-primary-grid{margin-bottom:12px}.company-scale-grid>div{padding:15px 10px}.company-scale-grid dt{min-height:32px}.company-scale-grid .company-count{font-size:clamp(17px,4.8vw,23px)}}
+@media(max-width:370px){.partner-layout .company-subnav a:nth-child(3){border-top:0}.company-motto-logo{width:1.7em;max-width:35%}}
