@@ -1,5 +1,5 @@
 const stores=[
-{ name:"동성로점", type:"direct", number:"053-421-3018" },
+{ name:"동성로점", type:"direct", number:"053-421-3018", photo:"/assets/store-dongseongro.webp", photoWidth:2048, photoHeight:1260, photoPosition:"50% 75%" },
 { name:"강촌점", type:"direct", number:"053-983-9114", photo:"/assets/store-gangchon.webp", photoWidth:1853, photoHeight:2048, photoPosition:"50% 24%" },
 { name:"대구센터", type:"direct", number:"053-243-0888", photo:"/assets/store-daegu-center.webp", photoWidth:2048, photoHeight:1445, photoPosition:"50% 45%" },
 { name:"구미 원평점", type:"direct", number:"054-604-0777", photo:"/assets/store-wonpyeong.webp", photoWidth:2048, photoHeight:841, photoPosition:"50% 50%", photoFit:"contain" },
