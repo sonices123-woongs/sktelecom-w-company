@@ -3,7 +3,7 @@ const stores=[
 { name:"강촌점", type:"direct", number:"053-983-9114" },
 { name:"대구센터", type:"direct", number:"053-243-0888" },
 { name:"구미 원평점", type:"direct", number:"054-604-0777" },
-{ name:"서부센터", type:"direct", number:"053-243-6060" },
+{ name:"서부센터", type:"direct", number:"053-243-6060", photo:"/assets/store-seobu-center.webp" },
 { name:"만촌센터", type:"direct", number:"053-216-5566" },
 { name:"시지점", type:"consigned", number:"053-795-4944" },
 { name:"중산직영점", type:"consigned", number:"070-7457-2222" },
@@ -13,6 +13,9 @@ const stores=[
 { name:"범물점", type:"consigned", number:"070-7456-1111" }
 ];
 const grid=document.getElementById("store-grid"), input=document.getElementById("store-search"), count=document.getElementById("store-count"), filters=[...document.querySelectorAll(".filter")];
+// Enable temporary sample thumbnails only on the stores page while reviewing the design.
+const exampleStorePhoto="/assets/store-seobu-center.webp";
+const showStorePhotos=grid?.dataset.photoPreview==="true";
 let active="all";
 function renderStores(){
  const q=input.value.trim().toLowerCase().replace(/\s/g,"");
@@ -24,7 +27,15 @@ function renderStores(){
  const el=document.createElement("article");el.className="store";
  const type=s.type==="direct"?"직영":"위탁";
  const map="https://map.naver.com/p/search/"+encodeURIComponent("SK텔레콤 더블유 "+s.name);
- el.innerHTML='<div class="store-top"><h3>'+s.name+'</h3><span class="store-type '+s.type+'">'+type+'</span></div><div class="number">'+s.number+'</div><div class="store-actions"><a href="tel:'+s.number.replace(/-/g,"")+'" aria-label="'+s.name+' 전화 문의">전화 문의</a><a href="'+map+'" target="_blank" rel="noopener" aria-label="'+s.name+' 지도에서 검색">지도 검색</a></div>';
+ const details='<div class="store-top"><h3>'+s.name+'</h3><span class="store-type '+s.type+'">'+type+'</span></div><div class="number">'+s.number+'</div><div class="store-actions"><a href="tel:'+s.number.replace(/-/g,"")+'" aria-label="'+s.name+' 전화 문의">전화 문의</a><a href="'+map+'" target="_blank" rel="noopener" aria-label="'+s.name+' 지도에서 검색">지도 검색</a></div>';
+ const photo=showStorePhotos?(s.photo||exampleStorePhoto):"";
+ if(photo){
+  const example=!s.photo;
+  const label=example?'<span class="store-photo-example">예시 사진 · 서부센터</span>':"";
+  const alt=example?"서부센터 외관 예시 사진":s.name+" 외관 사진";
+  el.classList.add("has-photo");
+  el.innerHTML='<div class="store-photo"><img src="'+photo+'" alt="'+alt+'" width="2048" height="1151" loading="lazy" decoding="async">'+label+'</div><div class="store-body">'+details+'</div>';
+ }else{el.innerHTML=details;}
  grid.append(el);
  }
 }
