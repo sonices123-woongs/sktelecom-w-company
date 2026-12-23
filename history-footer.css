@@ -1,0 +1,9 @@
+/* History award image and shared corporate footer. Loaded after corporate.css. */
+.corporate .footer-main{padding-top:0;padding-bottom:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);align-items:center;gap:24px}
+.corporate .footer-brand{justify-self:start}
+.corporate .footer-info{text-align:center;min-width:0}
+.corporate .footer-info>span{margin:0 0 0 9px}
+.corporate .top-link{justify-self:end;align-self:center}
+@media(max-width:860px){.corporate .footer-main{grid-template-columns:minmax(0,1fr);gap:14px;justify-items:center}.corporate .footer-brand,.corporate .top-link{justify-self:center}.corporate .footer-info>span{margin:0 5px}}
+.company-award-photo{position:absolute;inset:0 0 0 36%;z-index:-1;background:url('assets/company-awards.webp') center 70%/cover no-repeat;opacity:1;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.16) 18%,rgba(0,0,0,.34) 38%,rgba(0,0,0,.42) 50%,rgba(0,0,0,.76) 70%,rgba(0,0,0,.98) 90%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.16) 18%,rgba(0,0,0,.34) 38%,rgba(0,0,0,.42) 50%,rgba(0,0,0,.76) 70%,rgba(0,0,0,.98) 90%,#000 100%)}
+@media(max-width:760px){.company-award-photo{left:22%;opacity:1;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.12) 25%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.36) 70%,rgba(0,0,0,.70) 88%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.12) 25%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.36) 70%,rgba(0,0,0,.70) 88%,#000 100%)}.company-timeline h3,.company-timeline time,.company-timeline-current p{text-shadow:0 0 5px #fff,0 0 12px #fff}}
