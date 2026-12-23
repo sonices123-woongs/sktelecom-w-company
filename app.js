@@ -1,6 +1,6 @@
 const stores=[
 { name:"동성로점", type:"direct", number:"053-421-3018" },
-{ name:"강촌점", type:"direct", number:"053-983-9114" },
+{ name:"강촌점", type:"direct", number:"053-983-9114", photo:"/assets/store-gangchon.webp", photoWidth:1853, photoHeight:2048, photoPosition:"50% 24%" },
 { name:"대구센터", type:"direct", number:"053-243-0888" },
 { name:"구미 원평점", type:"direct", number:"054-604-0777" },
 { name:"서부센터", type:"direct", number:"053-243-6060", photo:"/assets/store-seobu-center.webp" },
@@ -33,8 +33,10 @@ function renderStores(){
   const example=!s.photo;
   const label=example?'<span class="store-photo-example">예시 사진 · 서부센터</span>':"";
   const alt=example?"서부센터 외관 예시 사진":s.name+" 외관 사진";
+  const width=s.photoWidth||2048, height=s.photoHeight||1151;
+  const position=s.photoPosition?' style="object-position:'+s.photoPosition+'"':"";
   el.classList.add("has-photo");
-  el.innerHTML='<div class="store-photo"><img src="'+photo+'" alt="'+alt+'" width="2048" height="1151" loading="lazy" decoding="async">'+label+'</div><div class="store-body">'+details+'</div>';
+  el.innerHTML='<div class="store-photo"><img src="'+photo+'" alt="'+alt+'" width="'+width+'" height="'+height+'"'+position+' loading="lazy" decoding="async">'+label+'</div><div class="store-body">'+details+'</div>';
  }else{el.innerHTML=details;}
  grid.append(el);
  }
