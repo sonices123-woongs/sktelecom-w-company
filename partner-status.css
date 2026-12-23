@@ -20,3 +20,30 @@
 .status-map-footnote{margin:0;padding:0 28px 20px;color:#647487;font-size:12px;line-height:1.6}
 @media(max-width:760px){.partner-layout .company-subnav{grid-template-columns:repeat(4,minmax(0,1fr))}.partner-layout .company-subnav a{font-size:13px}.status-region-head{padding:20px 18px 8px;gap:12px}.status-region-head h3{font-size:21px}.status-region-total{min-width:100px;padding-left:12px}.status-region-total>span{font-size:11px}.status-region-total strong{font-size:34px}.status-region-total small{font-size:14px;margin-left:3px}.status-region-details{margin:0 18px}.status-region-details dl{grid-template-columns:repeat(2,minmax(0,1fr))}.status-map-footnote{padding:0 18px 18px}.status-map-hint{display:block}}
 @media(max-width:370px){.partner-layout .company-subnav{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-layout .company-subnav a:nth-child(n+3){border-top:1px solid #e6e9ed}}
+
+/* Interactive regional map */
+.status-map-instruction{font-size:13px;color:#647487;margin:0;line-height:1.5}
+.status-map-svg{max-width:760px}
+.status-map-region{cursor:pointer;outline:none}
+.status-map-shape{transition:fill .2s ease,stroke .2s ease,stroke-width .2s ease}
+.status-map-name{font-size:16px;font-weight:750;fill:#405971;pointer-events:auto;user-select:none;paint-order:stroke;stroke:#f7f9fb;stroke-width:2px;stroke-linejoin:round;transition:fill .2s ease}
+.status-map-region.region-muted .status-map-name{font-weight:600;fill:#738595;font-size:14px}
+.status-map-region.region-daegu .status-map-shape{fill:#cedce7}
+.status-map-region.region-daegu .status-map-name{font-weight:850;font-size:18px}
+.status-map-region.is-active .status-map-shape{fill:#df795f;stroke:#b84b36;stroke-width:2.2}
+.status-map-region.is-active .status-map-name{fill:#fff;stroke:#aa513d;stroke-width:2.5px;font-weight:850}
+.status-tooltip-text{fill:#fff;font-size:15px;font-weight:750}
+.status-map-footnote{padding-top:6px}
+.partner-strength-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.partner-strength-card{border:1px solid #dfe5ea;border-radius:12px;background:#fff;padding:26px 24px;min-width:0;box-shadow:0 5px 18px #26384706}
+.partner-strength-tag{display:block;margin-bottom:12px;color:#bd4836;font-size:13px;font-weight:800;letter-spacing:-.01em}
+.partner-strength-card h3{font-size:clamp(19px,2vw,23px);font-weight:800;line-height:1.42;color:#25394d;letter-spacing:-.045em;margin:0 0 12px}
+.partner-strength-card p{color:#596a7c;line-height:1.78;font-size:15px;margin:0}
+.partner-benefit-card{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-top:16px;background:linear-gradient(110deg,#fff8f5,#fff);border-color:#f0dcd5}
+.partner-benefit-card .button{flex:0 0 auto}
+.partner-settlement-card{background:linear-gradient(145deg,#f1f6fa,#fff)}
+.settlement-stat{display:flex;align-items:baseline;gap:5px;color:#25394d;margin:-6px 0 7px}
+.settlement-stat strong{font-size:64px;line-height:1;font-weight:850;letter-spacing:-.08em}
+.settlement-stat span{font-size:24px;font-weight:750}
+@media(max-width:760px){.partner-strength-grid{grid-template-columns:1fr;gap:12px}.partner-strength-card{padding:22px 18px}.partner-benefit-card{align-items:flex-start;flex-direction:column;gap:14px}.status-map-instruction{font-size:12px}.status-map-name{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.status-map-shape,.status-map-name{transition:none}}
