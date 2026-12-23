@@ -1,8 +1,8 @@
 const stores=[
 { name:"동성로점", type:"direct", number:"053-421-3018" },
 { name:"강촌점", type:"direct", number:"053-983-9114", photo:"/assets/store-gangchon.webp", photoWidth:1853, photoHeight:2048, photoPosition:"50% 24%" },
-{ name:"대구센터", type:"direct", number:"053-243-0888" },
-{ name:"구미 원평점", type:"direct", number:"054-604-0777" },
+{ name:"대구센터", type:"direct", number:"053-243-0888", photo:"/assets/store-daegu-center.webp", photoWidth:2048, photoHeight:1445, photoPosition:"50% 45%" },
+{ name:"구미 원평점", type:"direct", number:"054-604-0777", photo:"/assets/store-wonpyeong.webp", photoWidth:2048, photoHeight:841, photoPosition:"50% 50%", photoFit:"contain" },
 { name:"서부센터", type:"direct", number:"053-243-6060", photo:"/assets/store-seobu-center.webp" },
 { name:"만촌센터", type:"direct", number:"053-216-5566" },
 { name:"시지점", type:"consigned", number:"053-795-4944" },
@@ -34,7 +34,7 @@ function renderStores(){
   const label=example?'<span class="store-photo-example">예시 사진 · 서부센터</span>':"";
   const alt=example?"서부센터 외관 예시 사진":s.name+" 외관 사진";
   const width=s.photoWidth||2048, height=s.photoHeight||1151;
-  const position=s.photoPosition?' style="object-position:'+s.photoPosition+'"':"";
+  const position=s.photoPosition||s.photoFit?' style="object-position:'+(s.photoPosition||"50% 50%")+';object-fit:'+(s.photoFit||"cover")+'"':"";
   el.classList.add("has-photo");
   el.innerHTML='<div class="store-photo"><img src="'+photo+'" alt="'+alt+'" width="'+width+'" height="'+height+'"'+position+' loading="lazy" decoding="async">'+label+'</div><div class="store-body">'+details+'</div>';
  }else{el.innerHTML=details;}
