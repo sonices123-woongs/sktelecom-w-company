@@ -1,0 +1,22 @@
+/* Partnership status — isolated styles for the reviewable regional map */
+.status-region-card{border:1px solid #e0e6ec;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#fff 0%,#f6f8fa 60%,#eef3f7 100%);box-shadow:0 8px 26px #26384708}
+.status-region-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 30px 12px}
+.status-region-kicker{color:#c64d3d;font-weight:800;font-size:14px;margin:0 0 5px;letter-spacing:-.025em}
+.status-region-head h3{color:#25394d;font-weight:850;font-size:clamp(21px,2.6vw,28px);line-height:1.38;letter-spacing:-.055em;margin:0 0 7px}
+.status-estimate-note{margin:0;color:#637487;font-size:13px;font-weight:650}
+.status-region-total{flex:0 0 auto;border-left:1px solid #dce3e9;padding-left:24px;line-height:1.15;text-align:center;min-width:155px;color:#22394f}
+.status-region-total>span{display:block;font-size:13px;font-weight:750;letter-spacing:-.04em;color:#637487;margin-bottom:5px}
+.status-region-total strong{display:block;font-size:clamp(38px,5vw,51px);font-weight:850;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.status-region-total small{font-size:17px;font-weight:750;margin-left:6px;letter-spacing:-.03em}
+.status-map-scroll{overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-color:#bdcbd7 transparent}
+.status-map-svg{width:100%;max-width:790px;min-width:590px;display:block;height:auto;margin:0 auto;font-family:inherit}
+.status-map-muted{fill:#8393a0;font-size:12.5px;font-weight:650}
+.status-map-hint{display:none;margin:4px 20px 12px;color:#647487;font-size:12px;text-align:center}
+.status-region-details{margin:0 28px;border-top:1px solid #dbe3e9;padding:12px 0}
+.status-region-details summary{cursor:pointer;font-size:14px;font-weight:750;color:#334b61}
+.status-region-details dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px;margin:12px 0 0}
+.status-region-details dl>div{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #dce3ea;font-size:14px}
+.status-region-details dt{font-weight:650;color:#465b6c}.status-region-details dd{margin:0;font-weight:750;color:#263d52}
+.status-map-footnote{margin:0;padding:0 28px 20px;color:#647487;font-size:12px;line-height:1.6}
+@media(max-width:760px){.partner-layout .company-subnav{grid-template-columns:repeat(4,minmax(0,1fr))}.partner-layout .company-subnav a{font-size:13px}.status-region-head{padding:20px 18px 8px;gap:12px}.status-region-head h3{font-size:21px}.status-region-total{min-width:100px;padding-left:12px}.status-region-total>span{font-size:11px}.status-region-total strong{font-size:34px}.status-region-total small{font-size:14px;margin-left:3px}.status-region-details{margin:0 18px}.status-region-details dl{grid-template-columns:repeat(2,minmax(0,1fr))}.status-map-footnote{padding:0 18px 18px}.status-map-hint{display:block}}
+@media(max-width:370px){.partner-layout .company-subnav{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-layout .company-subnav a:nth-child(n+3){border-top:1px solid #e6e9ed}}
