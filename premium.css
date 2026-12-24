@@ -1,0 +1,226 @@
+/* Company-wide visual refresh, based on the director's supplied reference.
+   Deliberately retains the existing header, photographic banners, content grids,
+   responsive layout, map and navigation geometry. */
+body.corporate{
+  --paper:#faf8f1;--paper-light:#fffdf7;--paper-warm:#f3eee2;
+  --gold:#b39a68;--gold-dark:#80643a;--gold-line:#d7ccb5;
+  --navy:#1b3048;--navy-light:#304b63;--red:#a43e40;--red-deep:#843033;
+  --brand:var(--red);--dark:var(--navy);--dark2:var(--navy);--ink:#242722;
+  --muted:#686356;--line:#ded6c6;--bg:var(--paper);--white:var(--paper-light);
+  --card-shadow:0 3px 7px #55462412,0 8px 18px #51401d0a;
+  background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-weight:400;letter-spacing:-.025em;-webkit-font-smoothing:antialiased;
+}
+.corporate h1,.corporate h2,.corporate h3{font-family:inherit;letter-spacing:-.045em;word-break:keep-all}
+.corporate .header{
+  background:linear-gradient(110deg,#fffdf8,#f3eee3);
+  border-bottom-color:var(--gold);box-shadow:inset 0 -3px 0 var(--gold),0 1px 6px #332c1f0d;
+}
+.corporate .brand{color:var(--ink)}
+.corporate .brand img{mix-blend-mode:multiply}
+.corporate .brand b{font-weight:750;letter-spacing:-.045em}
+.corporate .brand small{color:#554f43;font-weight:500}
+.corporate .header nav{color:var(--ink);font-weight:650}
+.corporate .header nav a{font-weight:650;letter-spacing:-.045em}
+.corporate .header nav a:hover,.corporate .header nav a.active{color:var(--ink)}
+.corporate .header nav a.active:after{background:var(--gold)}
+.corporate .header nav a:hover:not(.active){color:var(--red)}
+.corporate .tworld-link{
+  color:var(--ink);font-weight:550;background:var(--paper-light);
+  border-color:var(--navy);border-radius:8px;
+  box-shadow:inset 0 0 0 3px var(--paper-light),inset 0 0 0 4px var(--gold),0 3px 7px #40351b19;
+}
+.corporate .tworld-link span{font-weight:500}
+.corporate .tworld-link:hover{color:var(--red);border-color:var(--red)}
+.corporate .menu-toggle{background:var(--paper-light);border-color:var(--gold-line)}
+/* Keep existing photographic banners, including original brand accent colors. */
+.corporate .corporate-hero,.corporate .page-heading{--brand:#e94b35;--red:#e94b35;--red-deep:#c63e2b}
+.corporate .quick-bar{background:#fdfaf2;border-bottom-color:var(--gold-line);box-shadow:var(--card-shadow)}
+.corporate .quick-grid>a{border-color:var(--gold-line)}
+.corporate .quick-title{color:var(--navy);font-weight:700}
+.corporate .quick-sub,.corporate .quick-marker{color:var(--muted)}
+.corporate .quick-grid>a:hover .quick-title{color:var(--red)}
+.corporate .section-head h2,.corporate .company-panel-heading h2,.corporate .home-about-copy h2,.corporate .home-link-card h2,.corporate .home-location h2{
+  font-weight:750;letter-spacing:-.045em;color:var(--ink)
+}
+.corporate .section-head p,.corporate .company-panel-heading p{color:#504e44}
+.corporate .kicker{color:var(--gold-dark);font-weight:650;letter-spacing:.1em}
+.corporate .home-about-copy p{color:#504e44}
+.corporate .brand-feature{border-color:var(--gold-line);color:var(--navy)}
+.corporate .brand-feature img{mix-blend-mode:multiply}
+.corporate .facts{background:#f3eee2;border-color:var(--gold-line)}
+.corporate .facts-grid>div{border-color:var(--gold-line)}
+.corporate .facts-grid strong{color:#82683e;font-weight:750}
+.corporate .home-products,.corporate .store-section{background:transparent}
+.corporate .legacy-link{border-color:var(--gold-line)}
+.corporate .home-link-card.dark{color:white;background:linear-gradient(120deg,#1b3048,#304b63);border-color:var(--gold);box-shadow:var(--card-shadow)}
+.corporate .home-link-card.dark h2{color:#fff}
+.corporate .home-link-card.dark .kicker{color:#ebd5a6}
+.corporate .home-link-card.dark p{color:#e5e4df}
+/* Existing component sizes and layouts remain intact. */
+.corporate :is(.product-tile,.home-link-card:not(.dark),.service-callout,.partner-detail-feature,.partner-strength-card,.status-region-card,.location-card,.company-history-stage,.company-greeting,.org-branches article,.store,.empty){
+  background:linear-gradient(145deg,#fffdf7,#f8f4e9);
+  border-color:var(--gold-line);border-radius:12px;box-shadow:var(--card-shadow)
+}
+.corporate :is(.product-tile h3,.partner-strength-card h3,.service-callout h3,.store h3,.address h3,.org-branches h3){color:var(--navy);font-weight:700}
+.corporate :is(.product-icon,.partner-benefit-visual){background:#f5edda;border-color:var(--gold-line);color:var(--gold-dark)}
+.corporate .partner-benefit-visual{background:#fffdf7}
+.corporate .button{
+  border-color:#253b53;background:#253b53;color:#fff;font-weight:650;
+  border-radius:8px;box-shadow:0 2px 5px #302b1a12
+}
+.corporate .button:hover{background:#3a526d;border-color:#3a526d}
+.corporate .button.outline,.corporate .button.white{border-color:var(--gold);background:#fffdf7;color:var(--navy)}
+.corporate .button.outline:hover,.corporate .button.white:hover{background:#eee4ce;border-color:#b39a68;color:var(--navy)}
+.corporate .textlink,.corporate .partner-contact-email a{color:var(--red);font-weight:650;border-color:var(--gold)}
+.corporate .company-sidebar{
+  background:linear-gradient(145deg,#fffdf7,#f4efe2);border-color:var(--gold-line);
+  border-radius:12px;box-shadow:inset 0 0 0 3px #fffdf7,var(--card-shadow)
+}
+.corporate .company-sidebar-title{color:#fff;background:linear-gradient(110deg,#192a40,#314d65);font-weight:700;border-bottom:2px solid var(--gold);letter-spacing:-.04em}
+.corporate .company-subnav a{font-weight:500;color:#34352f;border-top-color:var(--gold-line)}
+.corporate .company-subnav a span{color:#9b8b70}
+.corporate .company-subnav a:hover,.corporate .company-subnav a:focus-visible{background:#f2e9d9;color:var(--red)}
+.corporate .company-subnav a.is-current{color:var(--red);background:#f4eae2;border-left-color:#b15c51;font-weight:650}
+.corporate .company-subnav a.is-current span{color:var(--red)}
+.corporate .company-panel-heading{border-bottom-color:var(--gold-line)}
+/* Company overview: director's reference, inside the original page frame. */
+.corporate #about .company-panel-heading{margin-bottom:22px;padding-bottom:13px}
+.corporate #about .company-panel-heading h2{margin-bottom:4px}
+.corporate #about .company-overview-feature{align-items:stretch;margin-bottom:24px}
+.corporate #about .company-overview-copy h3{
+  font-size:clamp(21px,2.05vw,26px);line-height:1.63;margin:0 0 18px;font-weight:700;
+  letter-spacing:-.045em;color:white;
+}
+.corporate #about .company-overview-copy h3 span{
+  background:linear-gradient(115deg,#192c43,#304b63);border:1px solid var(--gold);border-radius:10px;
+  padding:4px 13px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+  box-shadow:0 2px 5px #5c4e2a27;color:#fff;
+}
+.corporate #about .company-overview-copy p{font-size:17px;line-height:1.62;letter-spacing:-.035em;color:#35362f;margin:0 0 6px}
+.corporate #about .company-overview-motto{font-size:17px;line-height:1.45;position:relative;border:0;padding-left:15px;margin-top:18px;color:var(--red);font-weight:650}
+.corporate #about .company-overview-motto::before{content:"";width:4px;position:absolute;left:0;top:0;bottom:0;background:linear-gradient(var(--gold) 0 48%,var(--red) 48% 100%)}
+.corporate #about .company-overview-motto strong{color:var(--red);font-weight:700;font-size:inherit}
+.corporate #about .company-motto-type{
+  min-height:280px;border:1px solid #d9d0bd;
+  background:linear-gradient(130deg,#fffdf8,#f7f2e6);color:#232722;border-radius:13px;
+  box-shadow:inset 0 0 0 6px #fffdf8,inset 0 0 0 7px #e3dac7,0 5px 12px #4d3e2319;
+  font-family:Arial,"Noto Sans KR",sans-serif;
+}
+.corporate #about .company-motto-question{font-weight:700;margin-bottom:16px;letter-spacing:-.035em}
+.corporate #about .company-motto-words{font-weight:700;line-height:1.08;gap:5px;letter-spacing:-.035em}
+.corporate #about .company-motto-best{font-weight:700;font-style:normal;color:var(--red);border-top-color:var(--gold-line);margin-top:18px;padding-top:15px;letter-spacing:-.035em}
+.corporate #about .company-detail-grid{color:var(--ink)}
+.corporate #about .company-primary-grid{
+  background:#fbf8ef;border:1px solid var(--gold-line);
+  border-radius:13px;box-shadow:inset 0 0 0 5px #fffdf7,inset 0 0 0 6px #e1d7c3,var(--card-shadow);
+  padding:5px;margin:0 0 14px;overflow:hidden
+}
+.corporate #about .company-primary-grid>div{position:relative;padding:14px 14px;border-color:var(--gold-line)}
+.corporate #about .company-primary-grid dt{font-size:14px;margin-bottom:5px;color:#716451;font-weight:500;letter-spacing:-.045em}
+.corporate #about .company-primary-grid dt small{display:inline-block;font-size:10px;margin:0 0 0 2px;padding:0 4px;border:1px solid var(--gold-line);border-radius:8px;color:#716451;vertical-align:1px;white-space:nowrap}
+.corporate #about .company-primary-grid dd{font-size:clamp(17px,1.65vw,23px);font-weight:750;letter-spacing:-.047em;color:var(--ink)}
+.corporate #about .company-primary-grid .company-count{color:var(--red);font-size:clamp(17px,1.65vw,23px)}
+.corporate #about .company-primary-grid .company-count small{font-size:14px;color:inherit}
+.corporate #about .company-scale-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:transparent;border:0;margin:0;overflow:visible}
+.corporate #about .company-scale-grid>div{
+  position:relative;padding:15px 17px;min-height:108px;border:1px solid var(--gold);border-radius:12px;
+  background:linear-gradient(135deg,#fffdf7,#f7f1e4);box-shadow:inset 0 0 0 4px #fffdf7,inset 0 0 0 5px #dac8a3,var(--card-shadow)
+}
+.corporate #about .company-scale-grid dt{color:var(--ink);font-size:17px;font-weight:700;min-height:0;margin:0 0 5px}
+.corporate #about .company-scale-grid dt small{display:inline-block;color:#716451;font-size:11px;font-weight:400;line-height:1.4;border:1px solid var(--gold-line);border-radius:10px;padding:0 5px;margin:0 0 0 2px;white-space:nowrap;vertical-align:2px}
+.corporate #about .company-scale-grid .company-count{font-size:clamp(27px,3.3vw,39px);line-height:1.3;color:#8e713e;font-weight:750;letter-spacing:-.055em}
+.corporate #about .company-scale-grid .company-count small{font-size:clamp(13px,1.6vw,17px);color:#8e713e;font-weight:650;margin-left:4px}
+/* Small gold line-art details on the overview data cards. */
+.corporate .metric-icon{position:absolute;right:13px;top:13px;width:24px;height:24px;color:#9b8051;pointer-events:none}
+.corporate .company-scale-grid .metric-icon{top:auto;bottom:16px;right:16px;width:29px;height:29px}
+.corporate .metric-icon:before,.corporate .metric-icon:after,.corporate .metric-icon i,.corporate .metric-icon i:before,.corporate .metric-icon i:after{position:absolute;box-sizing:border-box;content:"";display:block}
+.corporate .mi-calendar:before{inset:4px 1px 2px;border:1.3px solid currentColor;border-radius:3px;background:linear-gradient(currentColor,currentColor) 0 5px/100% 1px no-repeat}
+.corporate .mi-calendar:after{left:6px;top:1px;width:2px;height:7px;background:currentColor;border-radius:2px;box-shadow:10px 0 currentColor}
+.corporate .mi-calendar i{left:7px;top:12px;width:2px;height:2px;background:currentColor;box-shadow:4px 0 currentColor,8px 0 currentColor,0 4px currentColor,4px 4px currentColor,8px 4px currentColor}
+.corporate .mi-pin:before{left:5px;top:1px;width:15px;height:15px;border:1.4px solid currentColor;border-radius:50% 50% 50% 3px;transform:rotate(-45deg)}
+.corporate .mi-pin:after{left:10px;top:6px;width:5px;height:5px;border:1px solid currentColor;border-radius:50%}
+.corporate .mi-pin i{bottom:1px;left:3px;width:20px;height:7px;border:1px solid currentColor;border-radius:50%;z-index:0}
+.corporate .mi-device:before{left:1px;top:1px;width:12px;height:22px;border:1.3px solid currentColor;border-radius:3px;background:linear-gradient(currentColor,currentColor) 0 3px/100% 1px no-repeat,linear-gradient(currentColor,currentColor) center bottom 2px/4px 1px no-repeat}
+.corporate .mi-device:after{right:0;top:9px;width:9px;height:11px;border:1.2px solid currentColor;border-radius:3px}
+.corporate .mi-device i{width:5px;height:3px;right:2px;top:6px;border:1px solid currentColor;border-bottom:0}
+.corporate .mi-chart{border-bottom:1.3px solid currentColor}
+.corporate .mi-chart:before{left:2px;bottom:1px;border:1.2px solid currentColor;width:6px;height:9px;box-shadow:9px -4px 0 -1px #f9f4e8,9px -4px 0 0 currentColor}
+.corporate .mi-chart:after{right:1px;bottom:1px;width:6px;height:20px;border:1.2px solid currentColor}
+.corporate .mi-chart i{top:5px;left:3px;width:23px;height:1.3px;background:currentColor;transform:rotate(-31deg);transform-origin:center}
+.corporate .mi-chart i:after{right:0;top:-3px;width:6px;height:6px;border-right:1.2px solid currentColor;border-top:1.2px solid currentColor;transform:rotate(45deg)}
+.corporate .mi-team:before{top:2px;left:10px;width:10px;height:10px;border:1.3px solid currentColor;border-radius:50%}
+.corporate .mi-team:after{left:6px;bottom:2px;width:18px;height:14px;border:1.3px solid currentColor;border-radius:10px 10px 3px 3px;background:#f9f4e8}
+.corporate .mi-team i{top:5px;left:1px;width:7px;height:7px;border:1.1px solid currentColor;border-radius:50%;box-shadow:20px 0 0 -1px #f9f4e8,20px 0 0 0 currentColor}
+.corporate .mi-team i:before,.corporate .mi-team i:after{top:7px;width:10px;height:11px;border:1.1px solid currentColor;border-radius:7px 7px 2px 2px}
+.corporate .mi-team i:before{left:-3px}.corporate .mi-team i:after{left:19px}
+.corporate .mi-store:before{left:3px;top:10px;width:24px;height:18px;border:1.3px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) 8px 7px/1px 10px no-repeat,linear-gradient(currentColor,currentColor) 16px 7px/1px 10px no-repeat}
+.corporate .mi-store:after{left:1px;top:5px;width:28px;height:9px;border:1.2px solid currentColor;border-radius:2px 2px 5px 5px;background:repeating-linear-gradient(90deg,#f8f1e3 0 5px,#bd8a77 5px 8px);transform:perspective(20px) rotateX(18deg)}
+.corporate .mi-store i{left:9px;top:1px;width:13px;height:5px;border:1px solid currentColor;border-radius:1px}
+.corporate .company-history-stage{background:#fffdf7}
+.corporate .company-timeline:before{background:#ccbea1}
+.corporate .company-timeline-dot{background:#b49b68;box-shadow:0 0 0 1px #b49b68}
+.corporate .company-timeline h3{font-weight:650;color:var(--navy)}
+.corporate .company-timeline-current h3,.corporate .company-timeline-current h3 strong,.corporate .company-timeline-current time{color:var(--red)}
+.corporate .company-timeline-current .company-timeline-dot{background:var(--red);box-shadow:0 0 0 2px var(--red)}
+.corporate .org-top{background:linear-gradient(110deg,#192b43,#314d65);border:1px solid var(--gold);box-shadow:var(--card-shadow)}
+.corporate .org-middle{background:#455a6b;border:1px solid var(--gold)}
+.corporate .connector,.corporate .org-branches:before,.corporate .org-branches article:before{background:#bdad90}
+.corporate .company-greeting{border-top-color:var(--gold)}
+.corporate .company-greeting h3{color:var(--navy);font-weight:700;letter-spacing:-.045em}
+.corporate .company-greeting p{color:#4c4b42}
+.corporate .company-greeting-signature{border-color:var(--gold-line)}
+.corporate .partner-detail-feature{border-top-color:var(--gold)}
+.corporate .partner-detail-feature h3{color:var(--navy);font-weight:700}
+.corporate .partner-detail-feature h3 strong,.corporate .partner-strength-tag{color:var(--red)}
+.corporate .partner-strength-card h3,.corporate .partner-settlement-card h3.settlement-promise{color:var(--navy);font-weight:700}
+.corporate .partner-detail-feature p,.corporate .partner-strength-card p{color:#4f5047}
+.corporate .status-region-card{background:#fffdf7}
+.corporate .status-region-total{border-color:var(--gold-line);color:var(--gold-dark)}
+.corporate .status-region-kicker{color:var(--red)}
+.corporate .status-region-head h3{color:var(--navy);font-weight:700}
+.corporate .filter{background:#fffdf7;border-color:var(--gold-line);color:var(--navy);font-weight:600;border-radius:8px}
+.corporate .filter:hover{border-color:var(--gold)}
+.corporate .filter.active{background:var(--navy);border-color:var(--navy);color:white}
+.corporate .search-wrap input{background:#fffdf7;border-color:var(--gold-line);border-radius:8px;color:var(--ink)}
+.corporate .store.has-photo{border-color:var(--gold-line);box-shadow:var(--card-shadow);border-radius:12px}
+.corporate .store-photo{border-bottom-color:var(--gold-line)}
+.corporate .store-type{color:#a13939;background:#f5e8de;font-weight:600}
+.corporate .store-type.consigned{color:#5c513c;background:#ece6d7}
+.corporate .store-actions a{background:#fffdf7;border-color:var(--gold-line);color:var(--navy);font-weight:600}
+.corporate .store-body .store-actions a:first-child{color:var(--red);border-color:#d6b9a2;background:#fbf2e6}
+.corporate .store-body .store-actions a:first-child:hover,.corporate .store-actions a:hover{background:#f2e7d3;border-color:var(--gold);color:var(--red)}
+.corporate .office-map{border-color:var(--gold-line)}
+.corporate .office-map figcaption{background:#fffdf7;border-color:var(--gold-line)}
+.corporate .location-label{color:var(--gold-dark)}
+.corporate footer{background:#efe9db;border-top-color:var(--gold-line);color:#62594c}
+.corporate .footer-brand strong,.corporate .top-link{color:var(--navy)}
+.corporate :is(a,button,input,summary):focus-visible{outline:3px solid #b39a68;outline-offset:3px}
+@media(max-width:860px){
+  .corporate .header nav{background:#fffdf7;border-bottom-color:var(--gold-line);box-shadow:var(--card-shadow)}
+  .corporate .header nav a.active{color:var(--red);background:#f3ece0;border-radius:6px}
+}
+@media(max-width:760px){
+  .corporate .company-subnav a{border-left-color:var(--gold-line)}
+  .corporate .company-subnav a.is-current{border-left-color:var(--gold-line);border-bottom-color:var(--red)}
+  .corporate #about .company-overview-copy h3{font-size:clamp(21px,5.9vw,25px)}
+  .corporate #about .company-overview-copy p{font-size:16px}
+  .corporate #about .company-primary-grid>div{padding:12px 11px}
+  .corporate #about .company-scale-grid{gap:8px}
+  .corporate #about .company-scale-grid>div{padding:12px 9px;min-height:90px}
+  .corporate #about .company-scale-grid dt{font-size:14px}
+  .corporate #about .company-scale-grid dt small{font-size:10px;margin:2px 0 0;display:block;width:max-content;max-width:100%;padding:0 3px}
+  .corporate #about .company-scale-grid .company-count{font-size:clamp(21px,5.8vw,30px)}
+  .corporate #about .company-scale-grid .company-count small{font-size:11px;margin-left:2px}
+  .corporate .company-scale-grid .metric-icon{display:none}
+  .corporate .company-primary-grid .metric-icon{right:8px;top:10px;transform:scale(.82);transform-origin:top right}
+}
+@media(max-width:370px){
+  .corporate #about .company-scale-grid{gap:6px}
+  .corporate #about .company-scale-grid>div{padding:11px 6px}
+  .corporate #about .company-scale-grid .company-count{font-size:20px}
+  .corporate .company-primary-grid .metric-icon{display:none}
+}
+
+@media(max-width:1020px){.corporate .company-scale-grid .metric-icon{display:none}}
