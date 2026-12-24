@@ -4,6 +4,25 @@
 #greeting .company-greeting-signature-line strong{margin:0;white-space:nowrap}
 #greeting .company-greeting-signature-line img{display:block;width:clamp(80px,12vw,122px);height:auto;object-fit:contain;flex:none}
 @media(max-width:400px){#greeting .company-greeting-signature-line{gap:9px}#greeting .company-greeting-signature-line strong{font-size:16px}}
+
+/* Organizational hierarchy: two divisions, with separate reporting lines. */
+#organization .org-chart-hierarchy{--org-line:#bdad90;--division-gap:24px;--leaf-gap:12px;--branch-height:27px;max-width:900px;margin:auto;padding:10px 0 22px}
+#organization .org-groups{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--division-gap)}
+#organization .org-group{position:relative;min-width:0;padding-top:var(--branch-height)}
+#organization .org-group:before{content:"";position:absolute;top:0;height:1px;background:var(--org-line)}
+#organization .org-wholesale:before{left:50%;right:calc(var(--division-gap) / -2)}
+#organization .org-retail:before{left:calc(var(--division-gap) / -2);right:50%}
+#organization .org-group:after{content:"";position:absolute;top:0;left:50%;height:var(--branch-height);width:1px;background:var(--org-line)}
+#organization .org-group-title{display:flex;align-items:center;justify-content:center;min-height:56px;width:min(230px,100%);margin:0 auto;position:relative;border:1px solid #b39a68;border-radius:10px;padding:12px 6px;background:linear-gradient(110deg,#233b50,#38546a);color:#fff;font-size:19px;font-weight:700;line-height:1.35;text-align:center;box-shadow:var(--card-shadow)}
+#organization .org-group-title:after{content:"";position:absolute;top:100%;left:50%;width:1px;height:25px;background:var(--org-line)}
+#organization .org-leaves{list-style:none;display:grid;grid-template-columns:repeat(var(--leaf-count),minmax(0,1fr));gap:var(--leaf-gap);padding:23px 0 0;margin:24px 0 0;position:relative}
+#organization .org-wholesale .org-leaves{--leaf-count:3;--leaf-edge:calc((100% - 2 * var(--leaf-gap)) / 6)}
+#organization .org-retail .org-leaves{--leaf-count:2;--leaf-edge:calc((100% - var(--leaf-gap)) / 4)}
+#organization .org-leaves:before{content:"";position:absolute;top:0;left:var(--leaf-edge);right:var(--leaf-edge);height:1px;background:var(--org-line)}
+#organization .org-leaves>li{position:relative;display:grid;place-content:center;min-height:82px;min-width:0;margin:0;padding:15px 4px;text-align:center;font-size:18px;font-weight:700;line-height:1.35;color:var(--navy);border:1px solid var(--gold-line);border-radius:10px;background:linear-gradient(135deg,#fffdf8,#f6f0e3);box-shadow:var(--card-shadow);white-space:nowrap}
+#organization .org-leaves>li:before{content:"";position:absolute;left:50%;top:-24px;height:23px;width:1px;background:var(--org-line)}
+@media(max-width:760px){#organization .org-chart-hierarchy{--division-gap:14px;--leaf-gap:7px;--branch-height:22px}#organization .org-group-title{font-size:17px;min-height:50px}#organization .org-leaves>li{min-height:70px;font-size:15px}}
+@media(max-width:420px){#organization .org-chart-hierarchy{--division-gap:10px;--leaf-gap:5px}#organization .org-group-title{font-size:15px;padding:10px 4px}#organization .org-leaves>li{min-height:60px;padding:10px 2px;font-size:13px;border-radius:7px}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..800&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="premium.css?v=20261224-3"></head><body class="corporate">
 <a class="skip" href="#main">본문으로 이동</a><header class="header"><div class="navshell"><a class="brand" href="/" aria-label="더블유대리점 홈"><img src="assets/w-logo.webp" alt="더블유 로고"><span><b>SK Telecom</b><small>더블유대리점</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="nav" type="button" aria-label="메뉴 열기"><span></span><span></span><span></span></button><nav id="nav" aria-label="주 메뉴"><a href="/about" class="active" aria-current="page">회사소개</a><a href="/partner">판매점 제휴</a><a href="/stores">매장찾기</a><a href="/products">상품소개</a><a href="/location">오시는 길</a></nav><a class="tworld-link" href="https://www.tworld.co.kr/web/home" target="_blank" rel="noopener">T world <span>바로가기</span></a></div></header>
 <main id="main"><section class="page-heading"><div class="office-visual" aria-hidden="true"><div class="office-photo-plane"><img class="office-photo" src="assets/daegu-office-sign-panel.webp" alt="" width="1774" height="887"><img class="office-sign-lettering" src="assets/office-sign-lettering.png" alt="" width="780" height="320"></div></div><div class="wrap"><div class="breadcrumb"><a href="/">홈</a><span aria-hidden="true">/</span><span>회사소개</span></div><p class="page-kicker">ABOUT US</p><h1>회사소개</h1><p>고객과 파트너를 더 가까이 연결하는 주식회사 더블유</p></div></section><div class="wrap company-layout" id="company-content">
@@ -63,18 +82,26 @@
     </section>
     <section class="company-panel" id="organization" aria-labelledby="organization-title">
       <div class="company-panel-heading"><h2 id="organization-title">조직도</h2><p>도매와 소매, 운영 지원이 유기적으로 연결되는 조직</p></div>
-      <div class="org-chart">
-    <div class="org-top"><b>대표이사</b></div>
-    <div class="connector"></div>
-    <div class="org-middle"><b>총괄이사</b></div>
-    <div class="connector"></div>
-    <div class="org-branches">
-      <article><h3>영업팀 <span>도매</span></h3><p>판매점 영업<br>거래처 관리</p></article>
-      <article><h3>전산팀 <span>도매</span></h3><p>개통 업무<br>전산 지원</p></article>
-      <article><h3>지원팀</h3><p>정책 · 재무<br>정산 · 재고</p></article>
-      <article><h3>소매팀</h3><p>직영매장 운영<br>위탁매장 관리</p></article>
-    </div>
-  </div>
+      <div class="org-chart org-chart-hierarchy">
+        <div class="org-top"><b>대표이사</b></div>
+        <div class="connector" aria-hidden="true"></div>
+        <div class="org-middle"><b>총괄이사</b></div>
+        <div class="connector" aria-hidden="true"></div>
+        <div class="org-groups">
+          <section class="org-group org-wholesale" aria-labelledby="org-wholesale-title">
+            <h3 class="org-group-title" id="org-wholesale-title">도매총괄</h3>
+            <ul class="org-leaves" aria-label="도매총괄 소속 팀">
+              <li>영업팀</li><li>전산팀</li><li>지원팀</li>
+            </ul>
+          </section>
+          <section class="org-group org-retail" aria-labelledby="org-retail-title">
+            <h3 class="org-group-title" id="org-retail-title">소매총괄</h3>
+            <ul class="org-leaves" aria-label="소매총괄 소속 매장">
+              <li>직영</li><li>위탁</li>
+            </ul>
+          </section>
+        </div>
+      </div>
     </section>
     <section class="company-panel" id="greeting" aria-labelledby="greeting-title">
       <div class="company-panel-heading"><h2 id="greeting-title">대표이사 인사말</h2><p>고객과 판매점 파트너 여러분께</p></div>
