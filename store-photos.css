@@ -12,3 +12,14 @@
 .store-body .store-actions a:first-child{color:#ab3d30;border-color:#ead5d0;background:#fff8f6}
 .store-body .store-actions a:first-child:hover{border-color:#e99b8e;background:#ffefe9}
 @media(max-width:600px){.corporate .store-grid{gap:14px}.store-body{padding:15px 16px 16px}.store-photo{aspect-ratio:16/9}}
+
+/* Direct store profile link; preserve the existing photo-card layout. */
+.corporate .store-photo.store-place-link{display:block;cursor:pointer;text-decoration:none;color:inherit}
+.store-place-link img{transition:transform .25s ease}
+.store-place-link:hover img{transform:scale(1.025)}
+.store-place-link:focus-visible{outline:3px solid #03a65b;outline-offset:-3px;z-index:1}
+.store-place-badge{position:absolute;top:10px;right:10px;display:inline-flex;align-items:center;gap:5px;padding:6px 9px;background:rgba(255,255,255,.96);color:#26322d;border:1px solid rgba(0,0,0,.08);border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.12);font-size:11px;font-weight:600;line-height:1.3;white-space:nowrap}
+.store-place-badge b{color:#03a65b;font-weight:850;font-size:13px;line-height:1}
+.store-place-badge>span{color:#03a65b;font-size:13px;line-height:1}
+.store-place-link:hover .store-place-badge,.store-place-link:focus-visible .store-place-badge{background:#fff;border-color:#03a65b}
+@media(prefers-reduced-motion:reduce){.store-place-link img{transition:none}.store-place-link:hover img{transform:none}}
